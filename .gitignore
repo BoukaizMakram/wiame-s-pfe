@@ -1,0 +1,8 @@
+node_modules/
+.claude/
+.env
+.env.local
+.vercel
+*.log
+.DS_Store
+bot.blend1
